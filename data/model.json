@@ -1,0 +1,46 @@
+{
+  "features": [
+    "ambient_temp_c",
+    "battery_temp_c",
+    "motor_rpm",
+    "motor_torque_nm",
+    "battery_cycles"
+  ],
+  "featureLabels": {
+    "ambient_temp_c": "Ambient Temperature",
+    "battery_temp_c": "Battery Pack Temperature",
+    "motor_rpm": "Motor Speed",
+    "motor_torque_nm": "Motor Torque Load",
+    "battery_cycles": "Battery Charge Cycles"
+  },
+  "means": [
+    26.855449999999983,
+    36.85606249999998,
+    1539.356875,
+    40.00336250000003,
+    430.74
+  ],
+  "stds": [
+    1.996719258558922,
+    1.4793392092734285,
+    180.97163110618882,
+    10.018919350089337,
+    254.43210567850875
+  ],
+  "coefficients": [
+    0.3409213255200506,
+    0.40000000000000024,
+    1.5546130532126952,
+    2.1670023882226093,
+    0.5530599488686077
+  ],
+  "intercept": -2.681756019592285,
+  "metadata": {
+    "teacherModel": "XGBoost (200 trees, depth 4)",
+    "dataset": "AI4I 2020 (UCI), relabeled to EV powertrain semantics",
+    "teacherAUC": 0.937,
+    "teacherF1": 0.319,
+    "distilledAUC": 0.872,
+    "trainedAt": "offline"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "currency": "INR",
+  "downtimeCostPerDay": 8500,
+  "emergencyMultiplier": 2.4,
+  "reactiveDowntimeDays": 6,
+  "proactiveDowntimeDays": 1,
+  "components": {
+    "battery_module": {
+      "label": "Battery Module Replacement",
+      "proactiveCost": 85000,
+      "notes": "Single module swap; full pack replacement avoided if caught early"
+    },
+    "battery_cooling": {
+      "label": "Battery Cooling System Service",
+      "proactiveCost": 12500,
+      "notes": "Coolant flush, pump inspection, thermal paste renewal"
+    },
+    "bms_recalibration": {
+      "label": "BMS Recalibration",
+      "proactiveCost": 4500,
+      "notes": "Battery management system cell-balancing recalibration"
+    },
+    "motor_bearing": {
+      "label": "Motor Bearing Replacement",
+      "proactiveCost": 18000,
+      "notes": "Traction motor bearing set including labor"
+    },
+    "power_electronics": {
+      "label": "Power Electronics Inspection",
+      "proactiveCost": 6500,
+      "notes": "Inverter and DC-DC converter thermal inspection"
+    },
+    "software_limit": {
+      "label": "OTA Torque Limit Update",
+      "proactiveCost": 0,
+      "notes": "Software-only intervention, applied over the air"
+    }
+  },
+  "formula": {
+    "expectedCostOfInaction": "P(failure) x (proactiveCost x emergencyMultiplier + reactiveDowntimeDays x downtimeCostPerDay)",
+    "costOfAction": "proactiveCost + proactiveDowntimeDays x downtimeCostPerDay",
+    "description": "Transparent expected-value cost model. Emergency repairs cost 2.4x planned repairs (parts expediting, towing, emergency labor) and incur 6 days of downtime versus 1 planned day."
+  }
+}

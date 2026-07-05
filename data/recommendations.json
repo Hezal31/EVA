@@ -1,0 +1,93 @@
+{
+  "MH-12-EV-4521": {
+    "headline": "Schedule battery module service within 48 hours",
+    "urgency": "P1",
+    "primaryAction": "Replace degraded battery module (pack section 3) and service the cooling loop",
+    "reasoning": "Failure probability of 89% is driven primarily by sustained high torque load combined with elevated battery pack temperature (43.0 C) at 780 charge cycles. Cell voltage delta of 121 mV indicates module-level imbalance beyond BMS correction range. State of Health at 71% confirms accelerated degradation.",
+    "steps": [
+      "Pull vehicle from route rotation at end of current shift",
+      "Apply OTA torque limit (-15%) immediately as a stopgap to reduce thermal load",
+      "Book battery module replacement at Pune Hub A service bay (parts in stock)",
+      "Run BMS recalibration after module swap and verify cell delta < 25 mV"
+    ],
+    "parts": ["Battery module (Nexon EV, section 3)", "Coolant kit", "Thermal interface material"],
+    "component": "battery_module",
+    "estimatedServiceHours": 6,
+    "generatedBy": "cached"
+  },
+  "MH-14-EV-2287": {
+    "headline": "Book cooling system service this week",
+    "urgency": "P1",
+    "primaryAction": "Service battery cooling system and replace motor bearing set",
+    "reasoning": "Failure probability of 80% with 870 charge cycles and battery temperature consistently at 42.3 C under load. The cargo duty cycle of this Ace EV produces sustained torque demand near rated maximum, accelerating both thermal stress and drivetrain wear. SoH at 68% is the lowest in the fleet.",
+    "steps": [
+      "Restrict vehicle to short-haul routes (< 40 km) until serviced",
+      "Schedule cooling system flush and pump inspection at Pimpri Depot",
+      "Replace traction motor bearing set during the same service window",
+      "Re-evaluate battery SoH after service; plan module replacement next quarter"
+    ],
+    "parts": ["Coolant kit", "Motor bearing set (Ace EV)", "Cooling pump gasket"],
+    "component": "battery_cooling",
+    "estimatedServiceHours": 4,
+    "generatedBy": "cached"
+  },
+  "MH-12-EV-3390": {
+    "headline": "Apply OTA torque limit and monitor for 2 weeks",
+    "urgency": "P2",
+    "primaryAction": "Push over-the-air torque limit update; schedule BMS recalibration at next planned service",
+    "reasoning": "Failure probability of 44% is moderate and driven by torque load trending upward over the last 30 days. Battery temperature (39.5 C) is elevated but within safe operating range. A software-only intervention removes most of the risk at zero parts cost.",
+    "steps": [
+      "Push OTA torque limit update (-10%) tonight during depot charging",
+      "Add vehicle to the 2-week enhanced telemetry watchlist",
+      "Bundle BMS recalibration with the next scheduled service visit"
+    ],
+    "parts": [],
+    "component": "software_limit",
+    "estimatedServiceHours": 0.5,
+    "generatedBy": "cached"
+  },
+  "KA-01-EV-7702": {
+    "headline": "Bundle BMS recalibration with next service",
+    "urgency": "P2",
+    "primaryAction": "BMS recalibration and power electronics thermal inspection",
+    "reasoning": "Failure probability of 39% reflects early-stage degradation: 640 charge cycles with SoH at 79% and a slowly widening cell voltage delta. No immediate intervention required, but deferring past 60 days risks escalation to module-level service.",
+    "steps": [
+      "Schedule BMS recalibration within 3 weeks at Bengaluru Hub",
+      "Inspect inverter thermal interface during the same visit",
+      "Review charging behavior — recommend limiting DC fast charging to 1x/week"
+    ],
+    "parts": [],
+    "component": "bms_recalibration",
+    "estimatedServiceHours": 1.5,
+    "generatedBy": "cached"
+  },
+  "MH-12-EV-5116": {
+    "headline": "Monitor with enhanced telemetry; service in 3 weeks",
+    "urgency": "P2",
+    "primaryAction": "Power electronics inspection with routine service",
+    "reasoning": "Failure probability of 35% driven by moderate torque load at 650 cycles. SoH remains healthy at 82%. Risk profile is stable rather than accelerating, allowing intervention to be bundled with the next planned maintenance window.",
+    "steps": [
+      "Add to enhanced telemetry watchlist",
+      "Bundle power electronics inspection with scheduled service (3 weeks out)",
+      "No route restrictions required"
+    ],
+    "parts": [],
+    "component": "power_electronics",
+    "estimatedServiceHours": 1,
+    "generatedBy": "cached"
+  },
+  "_default_healthy": {
+    "headline": "No action required — continue standard maintenance cycle",
+    "urgency": "P3",
+    "primaryAction": "Continue routine preventive maintenance schedule",
+    "reasoning": "All monitored parameters are within nominal operating ranges. Failure probability is low and battery State of Health is above the fleet-average threshold. The vehicle remains on its standard service interval.",
+    "steps": [
+      "Continue standard 10,000 km service interval",
+      "Routine telemetry monitoring (daily batch)"
+    ],
+    "parts": [],
+    "component": "software_limit",
+    "estimatedServiceHours": 0,
+    "generatedBy": "cached"
+  }
+}

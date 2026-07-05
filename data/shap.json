@@ -1,0 +1,156 @@
+{
+  "MH-12-EV-4521": {
+    "contributions": {
+      "ambient_temp_c": 3.459913969039917,
+      "battery_temp_c": 0.04424264281988144,
+      "motor_rpm": -0.48318472504615784,
+      "motor_torque_nm": 0.7422068119049072,
+      "battery_cycles": -0.2231583446264267
+    },
+    "bias": 0.12611664831638336,
+    "probability": 0.8908
+  },
+  "MH-14-EV-2287": {
+    "contributions": {
+      "ambient_temp_c": 2.911120653152466,
+      "battery_temp_c": 0.04623923823237419,
+      "motor_rpm": -0.4759443402290344,
+      "motor_torque_nm": 0.42563050985336304,
+      "battery_cycles": 2.055556535720825
+    },
+    "bias": 0.12611664831638336,
+    "probability": 0.7951
+  },
+  "MH-12-EV-3390": {
+    "contributions": {
+      "ambient_temp_c": 1.5792689323425293,
+      "battery_temp_c": 0.039212293922901154,
+      "motor_rpm": -0.47607770562171936,
+      "motor_torque_nm": 0.23321402072906494,
+      "battery_cycles": -0.6553138494491577
+    },
+    "bias": 0.12611664831638336,
+    "probability": 0.437
+  },
+  "KA-01-EV-7702": {
+    "contributions": {
+      "ambient_temp_c": 1.5043666362762451,
+      "battery_temp_c": 0.039209362119436264,
+      "motor_rpm": -0.5004404783248901,
+      "motor_torque_nm": -0.3698703348636627,
+      "battery_cycles": -0.6637975573539734
+    },
+    "bias": 0.12611664831638336,
+    "probability": 0.3899
+  },
+  "MH-12-EV-5116": {
+    "contributions": {
+      "ambient_temp_c": 1.5036309957504272,
+      "battery_temp_c": 0.039209362119436264,
+      "motor_rpm": -0.5007387399673462,
+      "motor_torque_nm": -0.3702148199081421,
+      "battery_cycles": -0.6624191403388977
+    },
+    "bias": 0.12611664831638336,
+    "probability": 0.3463
+  },
+  "MH-12-EV-1093": {
+    "contributions": {
+      "ambient_temp_c": -0.972051203250885,
+      "battery_temp_c": -0.18805351853370667,
+      "motor_rpm": -0.6547724604606628,
+      "motor_torque_nm": -2.34551739692688,
+      "battery_cycles": -1.5402107238769531
+    },
+    "bias": 0.12611664831638336,
+    "probability": 0.0335
+  },
+  "MH-12-EV-8841": {
+    "contributions": {
+      "ambient_temp_c": -0.9648520350456238,
+      "battery_temp_c": -0.25583136081695557,
+      "motor_rpm": -0.6628001928329468,
+      "motor_torque_nm": -2.348620891571045,
+      "battery_cycles": -1.5529701709747314
+    },
+    "bias": 0.12611664831638336,
+    "probability": 0.0136
+  },
+  "KA-01-EV-3358": {
+    "contributions": {
+      "ambient_temp_c": -1.174883484840393,
+      "battery_temp_c": -0.3004983961582184,
+      "motor_rpm": -0.6873394250869751,
+      "motor_torque_nm": -2.299372911453247,
+      "battery_cycles": -1.5070384740829468
+    },
+    "bias": 0.12611664831638336,
+    "probability": 0.0214
+  },
+  "MH-14-EV-6674": {
+    "contributions": {
+      "ambient_temp_c": 1.1960886716842651,
+      "battery_temp_c": -0.04713522270321846,
+      "motor_rpm": -0.5925593376159668,
+      "motor_torque_nm": -2.7078258991241455,
+      "battery_cycles": -1.114666223526001
+    },
+    "bias": 0.12611664831638336,
+    "probability": 0.045
+  },
+  "MH-12-EV-2205": {
+    "contributions": {
+      "ambient_temp_c": -1.1357759237289429,
+      "battery_temp_c": -0.2986415922641754,
+      "motor_rpm": -0.6689195036888123,
+      "motor_torque_nm": -2.338158369064331,
+      "battery_cycles": -1.596859097480774
+    },
+    "bias": 0.12611664831638336,
+    "probability": 0.011
+  },
+  "KA-01-EV-9917": {
+    "contributions": {
+      "ambient_temp_c": 0.5676693320274353,
+      "battery_temp_c": -0.18805351853370667,
+      "motor_rpm": -0.558862566947937,
+      "motor_torque_nm": -2.6051511764526367,
+      "battery_cycles": -1.323354721069336
+    },
+    "bias": 0.12611664831638336,
+    "probability": 0.0425
+  },
+  "MH-14-EV-4432": {
+    "contributions": {
+      "ambient_temp_c": 1.224025011062622,
+      "battery_temp_c": 0.017954465001821518,
+      "motor_rpm": -0.5507001280784607,
+      "motor_torque_nm": -2.6645519733428955,
+      "battery_cycles": -1.179565668106079
+    },
+    "bias": 0.12611664831638336,
+    "probability": 0.0486
+  },
+  "MH-12-EV-7758": {
+    "contributions": {
+      "ambient_temp_c": -1.1431490182876587,
+      "battery_temp_c": -0.29991596937179565,
+      "motor_rpm": -0.6646903157234192,
+      "motor_torque_nm": -2.3394935131073,
+      "battery_cycles": -1.5911060571670532
+    },
+    "bias": 0.12611664831638336,
+    "probability": 0.0052
+  },
+  "KA-01-EV-1180": {
+    "contributions": {
+      "ambient_temp_c": -0.9648374915122986,
+      "battery_temp_c": -0.25583863258361816,
+      "motor_rpm": -0.6628074645996094,
+      "motor_torque_nm": -2.348620891571045,
+      "battery_cycles": -1.5529701709747314
+    },
+    "bias": 0.12611664831638336,
+    "probability": 0.0211
+  }
+}

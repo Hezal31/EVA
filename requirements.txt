@@ -1,0 +1,33 @@
+# EVAI Platform - Python ML Backend Dependencies
+# These power the predictive-maintenance modules whose outputs are served
+# to the Next.js frontend (RUL prediction, SHAP explainability, multi-class
+# fault classification, and cost-of-delay optimization).
+
+# --- Core numerics & data handling ---
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.13.1
+
+# --- Machine learning / modeling ---
+scikit-learn==1.5.1
+xgboost==2.1.1
+lightgbm==4.5.0
+joblib==1.4.2
+
+# --- Explainability (SHAP feature attributions) ---
+shap==0.46.0
+
+# --- Time-series / sensor signal processing ---
+statsmodels==0.14.2
+
+# --- Model serving API (exposes predictions to the frontend) ---
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+pydantic==2.9.2
+python-dotenv==1.0.1
+
+# --- HTTP client for ingesting telemetry (CAN Bus / OBD-II / BMS gateways) ---
+httpx==0.27.2
+
+# --- Testing ---
+pytest==8.3.2
